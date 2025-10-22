@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Mini Sitio Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mi Mini Sitio Web</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="seccion">
+            <h2>Bienvenido</h2>
+            <p>Este es un sitio creado con HTML, CSS y JavaScript integrados.</p>
+            <button id="botonTema">Cambiar tema</button>
+        </section>
+
+        <section id="servicios" class="seccion">
+            <h2>Servicios</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Desarrollo Web</h3><p>Páginas modernas y adaptables.</p>
+                </div>
+                <div class="card">
+                    <h3>Apps Móviles</h3><p>Aplicaciones multiplataforma.</p>
+                </div>
+                <div class="card">
+                    <h3>Servicios en la Nube</h3><p>Soluciones seguras y escalables.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion">
+            <h2>Contáctanos</h2>
+            <form id="formContacto" novalidate>
+                <label for="nombre" class="sr-only">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" aria-describedby="error-nombre">
+                <span id="error-nombre" class="error-message" aria-live="polite"></span>
+
+                <label for="correo" class="sr-only">Correo</label>
+                <input type="email" id="correo" name="correo" placeholder="Tu correo" aria-describedby="error-correo">
+                <span id="error-correo" class="error-message" aria-live="polite"></span>
+
+                <label for="mensaje" class="sr-only">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje" aria-describedby="error-mensaje"></textarea>
+                <span id="error-mensaje" class="error-message" aria-live="polite"></span>
+
+                <button type="submit">Enviar</button>
+                <p id="resultado" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p> 2025 Proyecto Diseño Web II</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
